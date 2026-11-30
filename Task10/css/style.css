@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: monospace;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.navbar-home {
+    height: 70px;
+    padding: 0 20px;
+    background-color: #212121;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-home > a {
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+.navbar-home-links a {
+    font-family: "Times New Roman", serif;
+    font-size: 20px;
+    letter-spacing: 1px;
+    margin-left: 32px;
+}
+
+.header-home {
+    height: 600px;
+    padding-bottom: 25px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url("../images/back.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-home h2 {
+    color: white;
+    font-size: 35px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.header-home p {
+    color: white;
+    font-family: "Times New Roman", serif;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.header-home-buttons {
+    display: flex;
+}
+
+.header-home-buttons a {
+    padding: 12px 45px;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+.header-home-details {
+    background-color: #6f0f41;
+    margin-right: 15px;
+}
+
+.header-home-about {
+    background-color: #2c9279;
+}
+
+.children-home {
+    padding-top: 25px;
+}
+
+.children-home h2 {
+    text-align: center;
+    font-size: 26px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.children-home hr {
+    width: 200px;
+    height: 3px;
+    margin: 0 auto 50px;
+    background-color: #e50000;
+    border: none;
+}
+
+.children-content {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.children-content img {
+    width: 36%;
+}
+
+.children-content p {
+    width: 35%;
+    text-align: center;
+    font-family: "Times New Roman", serif;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.7;
+}
+
+.cards-home {
+    padding: 40px 0 70px;
+    background-color: #fcfcfc;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.card {
+    width: 42%;
+    padding: 20px 40px 40px;
+    margin-bottom: 30px;
+    background-color: white;
+    border: 1px solid #ccc;
+}
+
+.card:nth-last-child(-n+2) {
+    margin-bottom: 0;
+}
+
+.card img {
+    width: 100%;
+    height: 400px;
+    display: block;
+    margin-bottom: 18px;
+}
+
+.card p {
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.contact-home {
+    height: 545px;
+    padding-top: 75px;
+    background-image: url("../images/contact-bg.gif");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact-home h2,
+.email-home h2 {
+    color: white;
+    font-size: 35px;
+}
+
+.contact-home h2 {
+    margin-bottom: 35px;
+}
+
+.contact-home-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact-home-form input,
+.contact-home-form textarea {
+    width: 82%;
+    padding: 0 15px;
+    background-color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.contact-home-form input {
+    height: 56px;
+    margin-bottom: 50px;
+}
+
+.contact-home-form textarea {
+    height: 82px;
+    padding-top: 15px;
+    margin-bottom: 32px;
+    resize: vertical;
+}
+
+.contact-home button,
+.email-home button {
+    width: 120px;
+    height: 42px;
+    background-color: #212121;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    font-family: monospace;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.email-home {
+    height: 400px;
+    padding-top: 145px;
+    background-image: url("../images/email-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.email-home h2 {
+    margin-bottom: 46px;
+}
+
+.email-home-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.email-home-form input {
+    width: 85%;
+    height: 47px;
+    padding: 0 10px;
+    margin-bottom: 52px;
+    background-color: white;
+    border: none;
+    border-radius: 3px;
+    font-size: 16px;
+}
